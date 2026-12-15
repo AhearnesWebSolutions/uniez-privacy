@@ -19,18 +19,20 @@ a { color: var(--accent); }
 <body>
 <main>
 <h1>UniEZ privacy policy</h1>
-<p class="muted">Last updated 18 November 2026</p>
+<p class="muted">Last updated 15 December 2026</p>
 <h2>In short</h2>
 <p>UniEZ keeps your week in one place: classes, training, work and everything else. What you add is saved to your account so it syncs to every phone you sign in on. Only you can see it. UniEZ has no ads, no tracking and doesn't sell or share your data.</p>
 <h2>What UniEZ stores</h2>
 <p>Account: your email address and how you sign in (email code or Google). There are no passwords.</p>
 <p>Profile and settings: your name, university, main sport, where you row, units, theme, week starts and hourly pay rate.</p>
-<p>Calendar: the UCC timetable and Canvas feed links you paste (kept secret: the app can save them but never read them back), the events they contain, events you add, and which ones you tick off or mark cancelled.</p>
+<p>Calendar: the calendar links you paste (your UCC timetable, Canvas, or any other calendar link; kept secret: the app can save them but never read them back), the events they contain, events you add, and which ones you tick off or mark cancelled.</p>
 <p>Work: rota emails you forward from Bizimply, the shifts read from them, shifts you add, finish times and pay multipliers. The text of forwarded emails is cleared after 30 days, and forwarded emails that aren't rotas are deleted after 90 days.</p>
-<p>Training: workouts you log, and workouts imported from Concept2 or Strava if you connect them.</p>
+<p>To check that a rota really came from Bizimply, UniEZ also keeps, with each forwarded email, the address it was sent from, the email security checks recorded on it (SPF, DKIM and DMARC results) and when it was sent, and saves the address your rotas are forwarded from on your profile.</p>
+<p>Training: workouts you log, and workouts imported from Concept2 or Strava if you connect them. When you open a workout imported from Strava, UniEZ asks Strava for its cover photo and extra stats (such as elevation, laps and power) to show on that page. These stay in the app's memory until it closes and are never saved.</p>
+<p>Usage limits: so no account can overuse syncing, connecting and Strava lookups, the server notes when your account used them. Only the server can see this, and it's deleted after a day.</p>
 <h2>Where it's kept</h2>
 <p>Your data is stored with Supabase, on servers in Ireland (EU). Forwarded rota emails pass through CloudMailin, which delivers them to UniEZ. Sign-in codes are sent by email through Gmail. If you sign in with Google, Google tells UniEZ your email address and name.</p>
-<p>On your phone, UniEZ keeps a copy of your data so it works offline, and keeps your sign-in in the phone's secure storage. Both are removed when you sign out, and neither is included in Android backups.</p>
+<p>On your phone, UniEZ keeps a copy of your data so it works offline, a few choices that apply to that phone only (such as your reminder settings and which personal bests you've already been shown), and your sign-in in the phone's secure storage. Reminders are scheduled with the phone's own notifications and never leave it. All of this is removed when you sign out, and none of it is included in Android backups.</p>
 <h2>Who can see it</h2>
 <p>Only you, when signed in. Every table in the database is locked to your account, so no other UniEZ user can read or change your data. Live sync between your phones sends only &quot;something changed&quot; signals, never your data.</p>
 <h2>Strava and Concept2</h2>
